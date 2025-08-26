@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css"
+        integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm"
+        crossorigin="anonymous"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous"
+        referrerpolicy="no-referrer"/>
+
+    <!--Carlos-->
+    <link rel="stylesheet" href="css/actual.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="css/menu.css"/>
+
+</head>
+<body>
+  <header>
+    <!--Si la cagan lo arregla usted mismo pendejo-->
+    <!--Menu desplegable-->
+    <nav class="nav">
+      <div class="contenedor-nav">
+        <label class="nav-label">
+          <input type="checkbox" name="" id="menu-input" />
+        </label>
+
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="productos.html" class="nav-link">Gestionar de ventas</a>
+          </li>
+          <li class="nav-item">
+            <a href="actual.html" class="nav-link">Gestión de Inventario</a>
+          </li>
+            
+          <li class="nav-item">
+            <a href="categorias.html" class="nav-link">Gestión de Categorías de Producto</a>
+          </li>
+
+          <li class="nav-item">
+            <a href="clientes.html" class="nav-link">Gestión de Clientes</a>
+          </li>
+
+          <li class="nav-item">
+            <a href="gestiondeempleados.html" class="nav-link">Gestión de Empleados</a>
+          </li>
+
+          <li class="nav-item">
+            <a href="sedes.html" class="nav-link">Gestión de Sedes:</a>
+          </li>
+
+          <li class="nav-item">
+            <a href="reportes.html" class="nav-link"> Generación de Reportes:</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <h1>
+      Asod <br />
+      Sport
+    </h1>
+    <div class="buscar-with"></div>
+    <div class="buscar">
+      <!--input type="search" value="Buscar sede"-->
+      <input type="text" placeholder="Buscar" />
+      <button><i class="fa-solid fa-magnifying-glass"></i></button>
+    </div>
+    <div class="iconos-with">
+      <div class="iconos">
+        <i class="fa-solid fa-user"></i>
+        <i class="fa-solid fa-bag-shopping"></i>
+      </div>
+    </div>
+  </header>
+    <div class="prueba">
+        <h2 id="h1-g">Gestion De Inventario</h2>
+        <div class="linea"></div>
+    </div>
+    <!--Botones navegación (Entrada, Salida, Inventario actual) -->
+    <nav class="botones-navegacion">
+        <a href="inventario.html" class="btn-nav">Entrada</a>
+        <a href="salida.html" class="btn-nav">Salida</a>
+        <a href="actual.html" class="btn-nav">Inventario Actual</a>
+    </nav>
+
+    <!-- Tabla inventario actual -->
+        <section class="table-container">
+            <h4>Inventario Actual</h4>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nombre</th>
+                        <th>Categoría</th>
+                        <th>Cantidad</th>
+                        <th>Precio</th>
+                        <th>Sede</th>
+                        <th>Acción</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Camisa</td>
+                        <td>Ropa</td>
+                        <td>20</td>
+                        <td>40k</td>
+                        <td>Pereira</td>
+                        <td><button class="btn-small">Actualizar</button></td>
+                    </tr>
+                    <tr>
+                        <td>Pantalón</td>
+                        <td>Ropa</td>
+                        <td>20</td>
+                        <td>40k</td>
+                        <td>Pereira</td>
+                        <td><button class="btn-small">Actualizar</button></td>
+                    </tr>
+                    <tr>
+                        <td>Sudadera</td>
+                        <td>Ropa</td>
+                        <td>20</td>
+                        <td>40k</td>
+                        <td>Pereira</td>
+                        <td><button class="btn-small">Actualizar</button></td>
+                    </tr>
+                    <tr>
+                        <td>Tenis</td>
+                        <td>Ropa</td>
+                        <td>20</td>
+                        <td>40k</td>
+                        <td>Pereira</td>
+                        <td><button class="btn-small">Actualizar</button></td>
+                    </tr>
+                </tbody>
+            </table>
+</body>
+</html>

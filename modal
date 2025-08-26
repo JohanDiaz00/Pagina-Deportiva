@@ -1,0 +1,6 @@
+const openModal = document.querySelector("#abrir-modal");
+const modal = document.querySelector("#modal");
+
+openModal.addEventListener("click", () => {
+  modal.showModal();
+});

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/menu.css">
+    <link rel="stylesheet" href="css/estilosgestion.css">
+</head>
+<body>
+   <header>
+    <!--Si la cagan lo arregla usted mismo pendejo-->
+    <!--Menu desplegable-->
+    <nav class="nav">
+      <div class="contenedor-nav">
+        <label class="nav-label">
+          <input type="checkbox" name="" id="menu-input" />
+        </label>
+
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="productos.html" class="nav-link">Gestionar de ventas</a>
+          </li>
+          <li class="nav-item">
+            <a href="actual.html" class="nav-link">Gestión de Inventario</a>
+          </li>
+            
+          <li class="nav-item">
+            <a href="categorias.html" class="nav-link">Gestión de Categorías de Producto</a>
+          </li>
+
+          <li class="nav-item">
+            <a href="clientes.html" class="nav-link">Gestión de Clientes</a>
+          </li>
+
+          <li class="nav-item">
+            <a href="gestiondeempleados.html" class="nav-link">Gestión de Empleados</a>
+          </li>
+
+          <li class="nav-item">
+            <a href="sedes.html" class="nav-link">Gestión de Sedes:</a>
+          </li>
+
+          <li class="nav-item">
+            <a href="reportes.html" class="nav-link"> Generación de Reportes:</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <h1>
+      Asod <br />
+      Sport
+    </h1>
+    <div class="buscar-with"></div>
+    <div class="buscar">
+      <!--input type="search" value="Buscar sede"-->
+      <input type="text" placeholder="Buscar" />
+      <button><i class="fa-solid fa-magnifying-glass"></i></button>
+    </div>
+    <div class="iconos-with">
+      <div class="iconos">
+        <i class="fa-solid fa-user"></i>
+        <i class="fa-solid fa-bag-shopping"></i>
+      </div>
+    </div>
+  </header>
+    
+    <h1>Gestión de Empleados Vendedores</h1>
+
+  <div class="container">
+    
+    
+    <div class="form-section">
+      <h2>Agregar Nuevo Empleado</h2>
+      <label>Nombre completo</label>
+      <input type="text">
+
+      <label>Contacto (email o teléfono)</label>
+      <input type="text">
+
+      <label>Sede asignada</label>
+      <input type="text">
+
+      <label>Cargo / Rol</label>
+      <input type="text">
+
+      <label>Nombre de usuario</label>
+      <input type="text">
+
+      <label>Confirmar contraseña</label>
+      <div class="status">
+        <input type="radio" name="estado" id="activo">
+        <label for="activo">Activo</label>
+
+        <input type="radio" name="estado" id="inactivo">
+        <label for="inactivo">Inactivo</label>
+      </div>
+
+      <button class="guardar">Guardar</button>
+      <button class="cancelar">Cancelar</button>
+    </div>
+
+  
+    <div class="list-section">
+      <div class="search-section">
+        <input type="text" placeholder="Buscar por nombre, sede o usuario...">
+        <div class="filters">
+          <button>Todos</button>
+          <button>Sede 1</button>
+          <button>Sede 2</button>
+          <button>Activos</button>
+          <button>Inactivos</button>
+        </div>
+      </div>
+
+      <h2>Lista de Empleados</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Nombre</th>
+            <th>Usuario</th>
+            <th>Sede</th>
+            <th>Contacto</th>
+            <th>Estado</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Paul sneider</td>
+            <td>Psneider01</td>
+            <td>Sede Centro</td>
+            <td>555-1234</td>
+            <td>Activo <span class="icon">✏️</span></td>
+          </tr>
+          <tr>
+            <td>Javier Rodriguez</td>
+            <td>Jrodriguez08</td>
+            <td>Sede Norte</td>
+            <td>Jert13r@gmail.com</td>
+            <td>Inactivo <span class="icon">🗑️</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+  </div>
+</body>
+</html>

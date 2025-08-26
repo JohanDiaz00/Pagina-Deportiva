@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generación de Reportes</title>
+    <link rel="stylesheet" href="css/reportes.css">
+    <link rel="stylesheet" href="css/menu.css">
+</head>
+<body>
+   <header>
+    <!--Si la cagan lo arregla usted mismo pendejo-->
+    <!--Menu desplegable-->
+    <nav class="nav">
+      <div class="contenedor-nav">
+        <label class="nav-label">
+          <input type="checkbox" name="" id="menu-input" />
+        </label>
+
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="productos.html" class="nav-link">Gestionar de ventas</a>
+          </li>
+          <li class="nav-item">
+            <a href="actual.html" class="nav-link">Gestión de Inventario</a>
+          </li>
+            
+          <li class="nav-item">
+            <a href="categorias.html" class="nav-link">Gestión de Categorías de Producto</a>
+          </li>
+
+          <li class="nav-item">
+            <a href="clientes.html" class="nav-link">Gestión de Clientes</a>
+          </li>
+
+          <li class="nav-item">
+            <a href="gestiondeempleados.html" class="nav-link">Gestión de Empleados</a>
+          </li>
+
+          <li class="nav-item">
+            <a href="sedes.html" class="nav-link">Gestión de Sedes:</a>
+          </li>
+
+          <li class="nav-item">
+            <a href="reportes.html" class="nav-link"> Generación de Reportes:</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <h1>
+      Asod <br />
+      Sport
+    </h1>
+    <div class="buscar-with"></div>
+    <div class="buscar">
+      <!--input type="search" value="Buscar sede"-->
+      <input type="text" placeholder="Buscar" />
+      <button><i class="fa-solid fa-magnifying-glass"></i></button>
+    </div>
+    <div class="iconos-with">
+      <div class="iconos">
+        <i class="fa-solid fa-user"></i>
+        <i class="fa-solid fa-bag-shopping"></i>
+      </div>
+    </div>
+  </header>
+        <!--Este codigo es el mio-->
+        <nav id="segundo-header">
+            <a href="#ventas">Ventas</a>
+            <a href="#inventario">Inventario</a>
+            <a href="#otros">Otros informes</a>
+        </nav>
+    <main>
+        <!-- Reporte de Ventas -->
+        <section id="ventas" class="reportes">
+            <h2>Reporte de Ventas</h2>
+            <p>Filtrar por: <strong>Este mes</strong></p>
+            <img src="img/imageslineal.jpg" alt="Gráfico de ventas">
+            <ul>
+                <li>Enero: 320 und - $14,400,000</li>
+                <li>Marzo: 450 und - $20,250,000</li>
+                <li>Mayo: 510 und - $22,950,000</li>
+            </ul>
+        </section>
+
+        <!-- Reporte de Inventario -->
+        <section id="inventario" class="reportes">
+            <h2>Reporte de Inventario</h2>
+            <p>Filtrar por: <strong>Este mes</strong></p>
+            <img src="img/graficatorre.png" alt="Gráfico de inventario">
+            <ul>
+                <li>Camisetas: 120 und</li>
+                <li>Sudaderas: 340 und</li>
+                <li>Pantalones: 150 und</li>
+            </ul>
+        </section>
+
+        <!-- Otros informes -->
+        <section id="otros" class="reportes">
+            <h2>Otros informes</h2>
+            <p>Distribución de ingresos por categoría:</p>
+            <img src="img/graficapsatel.jpg" alt="Gráfico de otros informes">
+            <ul>
+                <li>Calzado: 20%</li>
+                <li>Ropa: 65%</li>
+                <li>Accesorios: 15%</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>2025 Sistema de Reportes</p>
+    </footer>
+</body>
+</html>

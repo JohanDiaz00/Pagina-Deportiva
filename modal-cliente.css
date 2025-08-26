@@ -1,0 +1,101 @@
+/*css*/
+.padre-modal{
+    display: flex;
+    width: 100%;
+    justify-content: center;
+}
+.modal h2{
+    margin: 1em 1em 1em 20%;
+    font-size: 2em;
+}
+.modal{
+  width: 700px;
+  min-height: 500px;
+}
+.cont-modal{
+    display: none;
+    position: fixed;
+    background-color: aliceblue;
+    width: 30; 
+    top: 5%;
+    overflow-y: auto;
+    max-height: 90%;
+    height: 1000px;
+    padding-left: 1em;
+    z-index: 999;
+}
+.boton-modal {
+  margin-top: 25px;
+  display: flex;
+  margin-left: 1em;
+  justify-content: center;
+  padding: 0px 10px;
+  background-color: rgb(33, 236, 33);
+  border-radius: 6px;
+  border: 1px black solid;
+  cursor: pointer;
+  transition: all 30ms ease;
+  width: 19%;
+  height: 40px;
+  margin-bottom: 10px;
+  font-size: 22px;
+}
+#modal, #modal2{
+    display: none;
+}
+#modal:checked ~ .cont-modal, #modal2:checked ~ .cont-modal{
+    display: flex;
+    flex-direction: column;
+    border: 2px solid black;
+    background-color: #FDF4FF;
+}
+.form1{
+    display: flex;
+    flex-direction: column;
+    margin: 1em;
+}
+.form1 input{
+    width: 50%;
+}
+.h2-modal{
+    padding: 10px 1em 0em 0px;
+}
+input[type="file"] {
+  display: none;
+}
+.custom-file-upload {
+  width: 80px;
+  height: 80px;
+  border: 2px dashed #aaa;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 40px;
+  color: #555;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.custom-file-upload:hover {
+  border-color: #33c933;
+  color: #33c933;
+}
+#botones{
+  display: flex;
+  gap: 1em;
+}
+#boton-añadir{
+  display: flex;
+  width: 80px;
+}
+#boton-cancelar, #boton-cancelar2{
+  display: flex;
+  width: 90px;
+}
+#boton-añadir2{
+  display: flex;
+  width: 100px;
+}
+.boton-modal label{
+  cursor: pointer;
+}

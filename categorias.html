@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css"
+      integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!--cristhoper-->
+    <link rel="stylesheet" href="css/categorias-style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="css/menu.css"/>
+    <link rel="stylesheet" href="css/modal-categoria.css">
+</head>
+<body>
+ <header>
+    <!--Si la cagan lo arregla usted mismo pendejo-->
+    <!--Menu desplegable-->
+    <nav class="nav">
+      <div class="contenedor-nav">
+        <label class="nav-label">
+          <input type="checkbox" name="" id="menu-input" />
+        </label>
+
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="productos.html" class="nav-link">Gestionar de ventas</a>
+          </li>
+          <li class="nav-item">
+            <a href="actual.html" class="nav-link">Gestión de Inventario</a>
+          </li>
+            
+          <li class="nav-item">
+            <a href="categorias.html" class="nav-link">Gestión de Categorías de Producto</a>
+          </li>
+
+          <li class="nav-item">
+            <a href="clientes.html" class="nav-link">Gestión de Clientes</a>
+          </li>
+
+          <li class="nav-item">
+            <a href="gestiondeempleados.html" class="nav-link">Gestión de Empleados</a>
+          </li>
+
+          <li class="nav-item">
+            <a href="sedes.html" class="nav-link">Gestión de Sedes:</a>
+          </li>
+
+          <li class="nav-item">
+            <a href="reportes.html" class="nav-link"> Generación de Reportes:</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <h1>
+      Asod <br />
+      Sport
+    </h1>
+    <div class="buscar-with"></div>
+    <div class="buscar">
+      <!--input type="search" value="Buscar sede"-->
+      <input type="text" placeholder="Buscar" />
+      <button><i class="fa-solid fa-magnifying-glass"></i></button>
+    </div>
+    <div class="iconos-with">
+      <div class="iconos">
+        <i class="fa-solid fa-user"></i>
+        <i class="fa-solid fa-bag-shopping"></i>
+      </div>
+    </div>
+  </header>
+    <div class="prueba">
+      <h2 id="h1-g">Gestion De Categorias </h2>
+      <div class="linea"></div>
+    </div>
+    <!--boton modal-->
+    <div class="boton-modal">
+      <label for="modal" class="editar">agregar categorias</label>
+    </div>
+    <!--modal-->
+    <div class="padre-modal">
+      <input type="checkbox" id="modal">
+        <div class="cont-modal">
+          <h2 class="h2-modal">Informacion De Categoria</h2>
+          <form class="form1">
+            <label>nombre de categoria</label>
+            <input type="text">
+          </form>
+          <form class="form1">
+            <!-- input oculto -->
+            <input type="file" id="imagen" name="imagen" accept="image/*">
+            <!-- label estilizado -->
+            <label>agregar imagen</label>
+            <label for="imagen" class="boton-img">+</label>
+          </form>
+          <div class="boton-modal">
+            <label for="modal" class="editar">Añadir</label>
+          </div>
+        </div>
+    </div>
+      <!--segundo modal inicio-->
+      <div class="padre-modal">
+        <input type="checkbox" id="modal2">
+          <div class="cont-modal">
+            <h2 class="h2-modal">Informacion De Categoria</h2>
+            <form class="form1">
+              <label>nombre de categoria</label>
+              <input type="text">
+            </form>
+            <div>
+              <form class="form1">
+                <!-- input oculto -->
+                <input type="file" id="imagen">
+                <!-- label estilizado -->
+                <label>editar imagen</label>
+                <label for="imagen" class="boton-img">
+                  <img src="img/hombre-categoria.jfif" alt="">
+                </label>
+              </form>
+            </div>
+            <div id="botones">
+              <div class="boton-modal" id="boton-añadir2">
+                <label for="modal2" class="editar">Actualizar</label>
+              </div>
+              <div class="boton-modal" id="boton-cancelar2">
+                <label for="modal2" class="editar">cancelar</label>
+              </div>
+            </div>
+            
+          </div>
+      </div>
+      <!--segundo modal final-->
+    <br>
+    <!--tabla inicio-->
+    <div class="elementos">
+        <div class="tabla1">
+            <p class="principal">nombre</p>
+            <p id="opciones1" class="principal">opciones</p>
+        </div>
+        <div class="tabla1">
+            <p class="elm1">hombre</p>
+            <div class="menu-contenedor">
+              ...
+              <div class="opciones">
+                <div class="icon2">
+                  <div class="editar">
+                    <label for="modal2" class="editar">
+                      <i class="fa-solid fa-pen-to-square"></i>
+                      <p>editar</p>
+                    </label>
+                  </div>
+                </div>
+                <div class="icon2" class="eliminar">
+                  <div class="eliminar">
+                    <i class="fa-solid fa-trash"></i>
+                    <a href="#">eliminar</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+        </div>
+        <div class="tabla1">
+            <p class="elm1">mujer</p>
+            <div class="menu-contenedor">
+              ...
+              <div class="opciones">
+                <div class="icon2">
+                  <div class="editar">
+                    <label for="modal2" class="editar">
+                      <i class="fa-solid fa-pen-to-square"></i>
+                      <p>editar</p>
+                    </label>
+                  </div>
+                </div>
+                <div class="icon2" class="eliminar">
+                  <div class="eliminar">
+                    <i class="fa-solid fa-trash"></i>
+                    <a href="#" >eliminar</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+        </div>
+        <div class="tabla1">
+            <p class="elm1">niños</p>
+            <div class="menu-contenedor">
+              ...
+              <div class="opciones">
+                <div class="icon2">
+                  <div class="editar">
+                    <label for="modal2" class="editar">
+                      <i class="fa-solid fa-pen-to-square"></i>
+                      <p>editar</p>
+                    </label>
+                  </div>
+                </div>
+                <div class="icon2" class="eliminar">
+                  <div class="eliminar">
+                    <i class="fa-solid fa-trash"></i>
+                    <a href="#">eliminar</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+        </div>
+        <div class="tabla1">
+            <p class="elm1">accesorios</p>
+            <div class="menu-contenedor">
+              ...
+              <div class="opciones">
+                <div class="icon2">
+                  <div class="editar">
+                    <label for="modal2" class="editar">
+                      <i class="fa-solid fa-pen-to-square"></i>
+                      <p>editar</p>
+                    </label>
+                  </div>
+                </div>
+                <div class="icon2" class="eliminar">
+                  <div class="eliminar">
+                    <i class="fa-solid fa-trash"></i>
+                    <a href="#">eliminar</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+        </div>
+        <div class="paginacion">
+          <nav aria-label="Page navigation example" class="paginador-nav">
+            <ul class="pagination">
+            <li class="page-item">
+            <a class="page-link" href="#" aria-label="Previous">
+              <span aria-hidden="true">&laquo;</span>
+              <span class="sr-only">Previous</span>
+            </a>
+            </li>
+            <li class="page-item"><a class="page-link" href="#">1</a></li>
+            <li class="page-item"><a class="page-link" href="#">2</a></li>
+            <li class="page-item"><a class="page-link" href="#">3</a></li>
+            <li class="page-item">
+            <a class="page-link" href="#" aria-label="Next">
+              <span aria-hidden="true">&raquo;</span>
+              <span class="sr-only">Next</span>
+            </a>
+            </li>
+            </ul>
+         </nav>
+        </div>
+      </div>
+</html>

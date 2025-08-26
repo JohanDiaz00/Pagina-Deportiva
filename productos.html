@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Registro de Venta</title>
+    <link rel="stylesheet" href="css/productos.css" />
+    <link rel="stylesheet" href="css/menu.css" />
+  </head>
+  <body>
+    <header>
+      <!--Si la cagan lo arregla usted mismo pendejo-->
+      <!--Menu desplegable-->
+      <nav class="nav">
+        <div class="contenedor-nav">
+          <label class="nav-label">
+            <input type="checkbox" name="" id="menu-input" />
+          </label>
+
+          <ul class="nav-list">
+            <li class="nav-item">
+              <a href="productos.html" class="nav-link">Gestionar de ventas</a>
+            </li>
+            <li class="nav-item">
+              <a href="actual.html" class="nav-link">Gestión de Inventario</a>
+            </li>
+
+            <li class="nav-item">
+              <a href="categorias.html" class="nav-link"
+                >Gestión de Categorías de Producto</a
+              >
+            </li>
+
+            <li class="nav-item">
+              <a href="clientes.html" class="nav-link">Gestión de Clientes</a>
+            </li>
+
+            <li class="nav-item">
+              <a href="gestiondeempleados.html" class="nav-link"
+                >Gestión de Empleados</a
+              >
+            </li>
+
+            <li class="nav-item">
+              <a href="sedes.html" class="nav-link">Gestión de Sedes:</a>
+            </li>
+
+            <li class="nav-item">
+              <a href="reportes.html" class="nav-link">
+                Generación de Reportes:</a
+              >
+            </li>
+          </ul>
+        </div>
+      </nav>
+
+      <h1>
+        Asod <br />
+        Sport
+      </h1>
+      <div class="buscar-with"></div>
+      <div class="buscar">
+        <!--input type="search" value="Buscar sede"-->
+        <input type="text" placeholder="Buscar" />
+        <button><i class="fa-solid fa-magnifying-glass"></i></button>
+      </div>
+      <div class="iconos-with">
+        <div class="iconos">
+          <i class="fa-solid fa-user"></i>
+          <i class="fa-solid fa-bag-shopping"></i>
+        </div>
+      </div>
+    </header>
+
+    <div class="contenedor">
+      <h1>Registro de Venta</h1>
+
+      <form id="formVenta">
+        <label>Nombre del Cliente:</label>
+        <input type="text" id="cliente" required />
+
+        <h3>Selecciona los productos:</h3>
+        <label
+          ><input type="checkbox" name="producto" value="20000" /> Producto A
+          ($20000)</label
+        ><br />
+        <label
+          ><input type="checkbox" name="producto" value="35000" /> Producto B
+          ($35000)</label
+        ><br />
+        <label
+          ><input type="checkbox" name="producto" value="15000" /> Producto C
+          ($15000)</label
+        ><br />
+
+        <h3>Total: $<span id="total">0</span></h3>
+
+        <button type="submit">Registrar Venta</button>
+      </form>
+    </div>
+
+    <div id="resultado"></div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
